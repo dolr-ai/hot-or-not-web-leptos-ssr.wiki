@@ -1,6 +1,9 @@
 API docs for reading data - https://firebase.google.com/docs/firestore/query-data/get-data#web_4
 (Firebase Config can be obtained from the firebase console)
 
+DB :-  ic-pump-fun
+Collection :- tokens-list
+
 ## Schema for a token
 
 key : token_root
