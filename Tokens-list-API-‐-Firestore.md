@@ -38,6 +38,6 @@ user_id: "iii5b-x73mi-vxin7-ulemh-kzjtu-hfkjn-fi4gj-kh5qk-usffr-3s7y6-uae"
 
 
 - get individual token details
+<img width="1044" alt="Screenshot 2025-03-20 at 12 38 49 PM" src="https://github.com/user-attachments/assets/7e3cd1b9-b3b7-4879-a8e2-bfa7b63b57fc" />
 
-need to use a where() clause. 
 
