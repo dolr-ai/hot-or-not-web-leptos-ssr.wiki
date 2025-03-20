@@ -27,6 +27,12 @@ user_id: "iii5b-x73mi-vxin7-ulemh-kzjtu-hfkjn-fi4gj-kh5qk-usffr-3s7y6-uae"
 ```
 
 ### APIs
-- list in reverse timestamp order
+- list in reverse timestamp order (Do check the schema above or in firestore and adapt)
+
+<img width="1014" alt="Screenshot 2025-03-20 at 12 21 11 PM" src="https://github.com/user-attachments/assets/737f4df8-4e19-429d-8647-0b8ce6f04b6f" />
+
+
 - get individual token details
+
+individual details API need not be called since we can retrieve all details in the list API itself. 
 
