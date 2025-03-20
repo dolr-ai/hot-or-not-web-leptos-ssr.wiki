@@ -1,6 +1,8 @@
 API docs for reading data - https://firebase.google.com/docs/firestore/query-data/get-data#web_4
 (Firebase Config can be obtained from the firebase console)
 
+SDK docs - https://firebase.google.com/docs/reference/js/firestore_
+
 DB :-  ic-pump-fun
 Collection :- tokens-list
 
@@ -37,5 +39,5 @@ user_id: "iii5b-x73mi-vxin7-ulemh-kzjtu-hfkjn-fi4gj-kh5qk-usffr-3s7y6-uae"
 
 - get individual token details
 
-individual details API need not be called since we can retrieve all details in the list API itself. 
+need to use a where() clause. 
 
