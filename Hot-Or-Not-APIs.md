@@ -58,7 +58,7 @@ console.log(serNat)
 
 ## APIs
 
-### Vote With Cents on Post
+### Vote With Sats on Post
 
 ```jsonc
 POST /api/vote
